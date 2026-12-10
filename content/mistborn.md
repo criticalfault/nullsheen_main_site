@@ -1,6 +1,6 @@
 ---
-title: "Mistborn RPG"
-description: "Mistborn RPG resources from Brotherwise Games: tools and references for running Brandon Sanderson's Scadrial at your table."
+title: "Mistborn RPG Fan Tools & 3D Prints"
+description: "Fan-made tools and 3D print files for the Mistborn RPG by Brotherwise Games, built to help GMs run Scadrial. Unofficial fan content."
 date: 2026-07-26T12:00:00Z
 draft: false
 type: page

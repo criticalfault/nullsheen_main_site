@@ -1,6 +1,6 @@
 ---
-title: "Stormlight Archive RPG"
-description: "Stormlight Archive RPG resources: Radiant reference cards, 3D print files and tools for running Brandon Sanderson's Roshar."
+title: "Stormlight Archive RPG Fan Tools & 3D Prints"
+description: "Fan-made tools, Radiant reference cards and 3D print files for the Stormlight Archive RPG by Brotherwise Games. Unofficial fan content."
 date: 2026-07-26T12:00:00Z
 draft: false
 type: page
