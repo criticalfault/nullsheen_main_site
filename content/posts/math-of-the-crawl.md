@@ -150,4 +150,4 @@ One test catches most broken stat blocks: **slots per hit = (average damage − 
 
 ---
 
-*A longer version of this article with item pricing, wand tables, and personal space costs was posted to Reddit. The full spreadsheet sources are available on request.*
+*A longer version of this article with item pricing, wand tables, and personal space costs was [posted to Reddit](https://www.reddit.com/r/DungeonCrawlerCarlRPG/comments/1yg0ba2/the_math_of_the_crawl_floorbyfloor_benchmarks/). The full spreadsheet sources are available on request.*
