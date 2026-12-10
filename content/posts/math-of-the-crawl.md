@@ -10,7 +10,9 @@ description: "A floor-by-floor reference for Dungeon Crawler Carl GMs: where cra
 keywords: ["Dungeon Crawler Carl RPG", "Dungeon Crawler Carl GM guide", "Dungeon Crawler Carl benchmarks", "DCC RPG floor guide", "crawler stat benchmarks"]
 ---
 
-A crawler leaving the Third Floor is roughly Level 17–25, with a main weapon around Rank 9, +4 in their main Stats, and 4-point health slots. The tables below give you the same picture for Floors 1–6, worked out from the *Dungeon Crawler Carl RPG* core rulebook (Royal Court Edition).
+I know a lot of us are struggling and we want to make this work for us. We want to capture that feeling we had reading the books and be able tThe tables below give you the same picture for Floors 1–5, worked out from the *Dungeon Crawler Carl RPG* core rulebook (Royal Court Edition).h mark for your PCs to act against the rivals you are building. All of the information i used comes straight out of the PDFs (Though i only have a PDF of the Core book, i had to hand enter the few things i pulled from the starter set to get values for the lower floors). I did use Claude to do the calculations as trying to pool 200+ Mob averages by hand and cross checking everything would take one person -months- of work. This also assumes you are using the formulas directly out of the book for mob/bosses/etc. It also assume you are using the adventure/book as written for rewards. Hopefully seeing what that averages per floor will help you understand better where people should be, if you want to tweak it one or another. I will be using these rules in my campaign i am starting in January, so I will keep people updated if that is of interest of how using these rules went and what i would change when running this again. 
+
+A crawler leaving the Third Floor is roughly Level 17–25, with a main weapon around Rank 9, +4 in their main Stats, and 4-point health slots. The tables below give you the same picture for Floors 1–5, worked out from the *Dungeon Crawler Carl RPG* core rulebook (Royal Court Edition).
 
 The book gives every formula but never adds them up into "what should my players look like on Floor X?" This article does that sum. Numbers come from two places: the book's own formulas run forward through a typical campaign, and the printed stat blocks for the 196 Mobs, NPCs, and Bosses on Floors 3–5 in the core rulebook plus the Campaign Toolkit's sample Floor 1 and 2 Neighborhoods.
 
@@ -128,8 +130,8 @@ The book gives one sample training price: 500 gold and 4 hours for a Spell Rank 
 | 5–6 | 3,000–4,000 | 5–6 h | Floor 3 |
 | 7–9 | 5,000–7,500 | 7–9 h | Floors 3–4 |
 | 10–11 | 9,000–11,000 | 10–11 h | Floors 4–5 |
-| 12–13 | 13,500–16,000 | 12–13 h | Floors 5–6 |
-| 14–15 | 20,000 | 14 h | Floor 6 |
+| 12–13 | 13,500–16,000 | 12–13 h | Floor 5 |
+| 14–15 | 20,000 | 14 h | Floor 5 (endgame) |
 
 From Floor 4 on, one paid Rank in a main weapon costs roughly a floor's leftover gold — so every floor asks the same question: one guaranteed Rank, or gear and potions?
 
@@ -137,7 +139,7 @@ From Floor 4 on, one paid Rank in a main weapon costs roughly a floor's leftover
 
 ## Quick table check
 
-One test catches most broken stat blocks: **slots per hit = (average damage − target DR) ÷ target's slot value, rounded down.** Against a typical crawler on Floors 3–6, a Mob that costs more than 3 slots per hit is a heavy hitter, and any single Boss attack over 5 slots warrants a warning or a once-per-round limit.
+One test catches most broken stat blocks: **slots per hit = (average damage − target DR) ÷ target's slot value, rounded down.** Against a typical crawler on Floors 3–5, a Mob that costs more than 3 slots per hit is a heavy hitter, and any single Boss attack over 5 slots warrants a warning or a once-per-round limit.
 
 - **Party behind the curve?** Hand out Good Sleep, a Neighborhood Map, or a Silver box with a "+1 Skill" potion before the next Boss. Two Levels behind is noticeable; five is a wipe risk on Floors 2 and 5.
 - **Party ahead?** Push Mob Levels to the top of the floor's band, or give a Boss a second action, rather than raising damage dice.
