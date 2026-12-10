@@ -3,10 +3,10 @@ title: "The Math of the Crawl: Floor-by-Floor Benchmarks"
 date: 2026-11-29T12:00:00Z
 draft: false
 authors: ["Dean"]
-banner: "/images/binary.png"
+banner: "/images/DungeonCrawlCarlCover.png"
 tags: ['Dungeon Crawler Carl', 'GM Helper', 'TTRPG']
 show_reading_time: true
-description: "A floor-by-floor reference for Dungeon Crawler Carl GMs: where crawlers should be in Levels, Stats, weapon Ranks, and combat math from Floor 1 to Floor 6."
+description: "A floor-by-floor reference for Dungeon Crawler Carl GMs: where crawlers should be in Levels, Stats, weapon Ranks, and combat math from Floor 1 to Floor 5."
 keywords: ["Dungeon Crawler Carl RPG", "Dungeon Crawler Carl GM guide", "Dungeon Crawler Carl benchmarks", "DCC RPG floor guide", "crawler stat benchmarks"]
 ---
 
@@ -56,7 +56,6 @@ Use the "leaving" column to check a party at the stairs, and the middle of each 
 | 3 | 9–15 → 17–25 | ~68 | +4 (+5 specialist) | 4 | 8–11 | 6–8 |
 | 4 | 17–25 → 26–36 | ~98 | +5 | 5 | 10–13 | 7–9 |
 | 5 | 26–36 → 35–47 | ~128 | +5 | 5 | 11–15 | 8–11 |
-| 6 | 35–47 → 44–58 | ~161 | +5 (+6 specialist) | 5–6 | 12–15 | 9–13 |
 
 **Book cross-check:** the pre-built crawlers in Appendix 2 (pp. 638–643) carry their main weapon or Spell at Rank 10 with a few Skills at 11–12, which matches the Floor 4–5 rows. The book's crawler-type enemies on Floor 5 are Level 36–43 with 116–143 Stat points — right on the Floor 5 row.
 
@@ -71,7 +70,6 @@ The book sets no quota for achievements, boxes, or Bosses. These ranges are buil
 | 3 | 8–14 | 3–6, Silver and Gold | 3–5 Neighborhood, 0–1 Borough | 1,000–5,000 |
 | 4 | 6–12 | 2–5, Silver and Gold | 3–5 Neighborhood or Borough | 3,000–12,000 |
 | 5 | 6–12 | 2–5, Gold, rare Platinum | 3–5, one may be City-tier | 8,000–25,000 |
-| 6 | 5–10 | 2–4, Gold and Platinum | 3–5 | 15,000–45,000 |
 
 ---
 
@@ -86,13 +84,12 @@ Slots are what matter, because DR and slot value eat most of each hit. Figures a
 | 3 | 40 | 2–3 / 4–6 | 40% | 3 slots | 5 slots | 85% | 3–4 |
 | 4 | 50 | 3–4 / 6–8 | 35% | 2–3 slots | 5 slots | 95% | 2 |
 | 5 | 50 | 4–5 / 8–10 | 30% | 4 slots | 6–7 slots | 95% | 3 |
-| 6 | 50–60 | 5–6 / 9–12 | 20% | 3 slots | 5 slots | 85% | 3–4 |
 
 A few things worth calling out:
 
 - **Floors 2 and 5 are the spikes.** On Floor 2 crawlers still have 2-point slots against Mob dice that have already scaled up. On Floor 5 the book's Mobs average 26 damage while crawler CON stays stuck at +5.
 - **Floor 4 is the breather.** Slot values jump to 5 while Mob dice hold at 3d.
-- **Evade odds fall every floor.** Crawlers' DEX Mods cap around +5 on Floor 4, but the Evade target keeps climbing +1 a floor. By Floor 6 a light-armor crawler evades only about 20% of Mob attacks without Dodge Ranks or gear.
+- **Evade odds fall every floor.** Crawlers' DEX Mods cap around +5 on Floor 4, but the Evade target keeps climbing +1 a floor.
 - **Heavy armor roughly doubles DR** but, under the optional encumbrance rule, puts Evade at Disadvantage — so dodge odds drop to about a third of the light-armor figure.
 
 ---
@@ -114,8 +111,6 @@ From Floor 3, the book's Mobs sit at about the party's Level and Neighborhood Bo
 | 5 | Mobs (44) | 43.5 (35–51) | 10 × 5 | 5 | 20–21 | 20–21 |
 | 5 | Bosses (10) | 62.5 (60–80) | 15.5 × 6 (15–25 × 6–7) | 5 | 20–21 | 21–22 |
 
-No book prints stat blocks for Floor 6 yet. Build them from the formulas: Floor 6 Mobs use 5d dice and hit on about 22. The same formulas predicted the Campaign Toolkit's Floor 2 Mobs almost exactly, so the formula side of this table is reliable.
-
 **What it means at the table:**
 
 - From Floor 3, every Mob has 10 health slots. Fights get longer only through slot value and DR, which both track the floor number.
@@ -123,7 +118,7 @@ No book prints stat blocks for Floor 6 yet. Build them from the formulas: Floor 
 
 ---
 
-## Training costs (quick reference)
+## Training costs - Attempted House Rule
 
 The book gives one sample training price: 500 gold and 4 hours for a Spell Rank at a guild (p. 331). This table extends that to all Ranks using the same logic — a paid Rank is worth what grinding it saves.
 
