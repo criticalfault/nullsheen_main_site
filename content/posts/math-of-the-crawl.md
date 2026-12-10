@@ -131,7 +131,7 @@ The book gives one sample training price: 500 gold and 4 hours for a Spell Rank 
 | 7–9 | 5,000–7,500 | 7–9 h | Floors 3–4 |
 | 10–11 | 9,000–11,000 | 10–11 h | Floors 4–5 |
 | 12–13 | 13,500–16,000 | 12–13 h | Floor 5 |
-| 14–15 | 20,000 | 14 h | Floor 5 (endgame) |
+| 14–15 | 20,000 | 14 h | Floor 5+ |
 
 From Floor 4 on, one paid Rank in a main weapon costs roughly a floor's leftover gold — so every floor asks the same question: one guaranteed Rank, or gear and potions?
 
