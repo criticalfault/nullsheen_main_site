@@ -1,0 +1,45 @@
+<!-- Affiliate click tracking: sends an "affiliate_click" event to Google Analytics
+     whenever a visitor clicks (or middle-clicks) a link to one of the partners below.
+     To add a partner, add a line to the list: [ "partner name", /pattern matching the link's host/ ]. -->
+<script>
+(function () {
+  var partners = [
+    ["Amazon",        /(^|\.)(amzn\.to|amazon\.[a-z.]+)$/i],
+    ["DriveThruRPG",  /(^|\.)(drivethrurpg\.com|dmsguild\.com)$/i],
+    ["Noble Knight",  /(^|\.)nobleknight\.com$/i],
+    // GraphicAudio links go through Commission Junction (CJ) click domains
+    ["GraphicAudio",  /(^|\.)(graphicaudio\.net|jdoqocy\.com|tkqlhce\.com|anrdoezrs\.net|dpbolvw\.net|kqzyfj\.com)$/i]
+  ];
+
+  function partnerFor(link) {
+    var host = link.hostname || "";
+    for (var i = 0; i < partners.length; i++) {
+      if (partners[i][1].test(host)) return partners[i][0];
+    }
+    return null;
+  }
+
+  function track(e) {
+    if (e.type === "auxclick" && e.button !== 1) return; // only middle-click
+    var link = e.target && e.target.closest ? e.target.closest("a[href]") : null;
+    if (!link) return;
+    var partner = partnerFor(link);
+    if (!partner || typeof window.gtag !== "function") return;
+
+    var text = (link.innerText || "").trim();
+    if (!text) {
+      var img = link.querySelector("img[alt]");
+      text = img ? "[image] " + img.alt : "[image]";
+    }
+    window.gtag("event", "affiliate_click", {
+      affiliate_partner: partner,
+      link_url: link.href,
+      link_text: text.slice(0, 100),
+      transport_type: "beacon"
+    });
+  }
+
+  document.addEventListener("click", track, true);
+  document.addEventListener("auxclick", track, true);
+})();
+</script>

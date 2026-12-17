@@ -1,0 +1,18 @@
+{{/* Builds one forwarding page per entry in data/qr.yaml */}}
+{{ range site.Data.qr }}
+  {{ $q := dict
+      "utm_source"   "qr"
+      "utm_medium"   (.medium | default "print")
+      "utm_campaign" (.campaign | default .code)
+      "utm_content"  .code
+  }}
+  {{ $sep := cond (strings.Contains .target "?") "&" "?" }}
+  {{ $dest := printf "%s%s%s" (.target | absURL) $sep (querify $q) }}
+  {{ $.AddPage (dict
+      "path"   .code
+      "title"  (printf "QR %s" .code)
+      "kind"   "page"
+      "params" (dict "destination" $dest "sitemap" (dict "disable" true))
+      "build"  (dict "list" "never")
+  ) }}
+{{ end }}

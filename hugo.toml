@@ -219,7 +219,6 @@ summaryLength = 70
   defaultDescription = "TTRPG Gaming Tools and Reviews - Shadowrun, Old Gods of Appalachia, Traveller and more!"
   
   # Analytics and Ads
-  fathomSiteId = "yoacwqsb"  # Replace with your Fathom site ID
   googleAdsenseId = "ca-pub-2802312263939980"    # Replace with your AdSense ID (ca-pub-XXXXXXXX)
   
   # Newsletter - MailerLite
