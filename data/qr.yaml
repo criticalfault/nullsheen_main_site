@@ -1,0 +1,15 @@
+# QR code short links.
+# Each entry becomes https://www.nullsheen.com/q/<code>/ and forwards the visitor
+# to "target" with UTM tags added, so Google Analytics shows where they came from.
+#
+#   code:     what goes in the QR URL (keep it short: letters, numbers, dashes)
+#   target:   the page on the site to send people to (a path like /shadowrun/)
+#   campaign: groups codes in Google Analytics (e.g. the event or print run)
+#   medium:   what the code is printed on (chip, card, poster, sticker...)
+#
+# Never delete a code that is already printed; point its target somewhere else instead.
+
+- code: test
+  target: /
+  campaign: qr-test
+  medium: test
