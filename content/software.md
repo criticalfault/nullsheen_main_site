@@ -60,8 +60,8 @@ I've decided to attempt to collect as much as I possibly can for various project
 ## Shadowrun 3rd Edition
 | Tool        | URL   | Description |
 | ----------- | ----- | ----------- |
-|The Shop - by Nightlife|[https://sourceforge.net/projects/the-shop-nightlife/](https://sourceforge.net/projects/the-shop-nightlife/)|A shop-style vehicle builder for SR3.|
-|RunnerForge|[https://sourceforge.net/projects/runnerforge/](https://sourceforge.net/projects/runnerforge/)|A new character generator for SR3.|
+|The Shop - by Nightlife|[https://sourceforge.net/projects/the-shop-nightlife/](https://sourceforge.net/projects/the-shop-nightlife/)|A shop-style vehicle builder for SR3. *(Work in Progress)*|
+|RunnerForge|[https://sourceforge.net/projects/runnerforge/](https://sourceforge.net/projects/runnerforge/)|A new character generator for SR3. *(Work in Progress)*|
 | Cyberdeck Custom Calculator|https://sourceforge.net/projects/ccoc/ - [CCOC](/files/ccoc-161.zip)| a cyberdeck calculator, which will be integrated into the great Shadowrun-computerizing-initiative, by communicating with other Shadowrun programs.|
 |Valkyrie Module|https://sourceforge.net/projects/valkyrie-module/|A dedicated implant management system for characters of the Shadowrun RPG; it currently implements all implants from SR3 and M&M.|
 |Matrix Generator| [https://matrix.nullsheen.com/](https://matrix.nullsheen.com/) |Generates Sheafs on the fly.|
@@ -111,3 +111,4 @@ I've decided to attempt to collect as much as I possibly can for various project
 | ------- | ----- | ---------- |
 |Dice Roller| [https://draff-roller.vercel.app/](https://draff-roller.vercel.app/)|Just a generic dice roller!|
 |iOS Dice Roller App for SR4-6|[https://apps.apple.com/ca/app/schattenwurf-for-shadowrun/id1336558219](https://apps.apple.com/ca/app/schattenwurf-for-shadowrun/id1336558219)|iOS dice roller app optimised for Shadowrun's dice pool system|
+|Gang Name Generator|[https://thrackdown.com/tools/gang-name-generator](https://thrackdown.com/tools/gang-name-generator)|Generate gang names for your Shadowrun games|
