@@ -153,8 +153,14 @@ summaryLength = 70
   parent = "menu.other"
 
 [[menu.main]]
-  name = "Public Access"
+  name = "Dungeon Crawler Carl"
   weight = 7
+  url = "/dungeon-crawler-carl/"
+  parent = "menu.other"
+
+[[menu.main]]
+  name = "Public Access"
+  weight = 8
   url = "/public-access/"
   parent = "menu.other"
 
