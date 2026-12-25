@@ -5,6 +5,7 @@ date: 2025-07-20T12:00:00Z
 draft: false
 type: page
 show_reading_time: false
+datatables: true
 ---
 
 Based on Matt Dinniman's LitRPG series, Dungeon Crawler Carl drops players into a hostile, game-show-style dungeon after the Earth's surface is destroyed. Crawlers have to fight their way through increasingly brutal floors while the dungeon's alien overlords broadcast the carnage for entertainment. The RPG, published by Renegade Game Studios, launched November 2026.
@@ -29,6 +30,8 @@ Tokens and props you can print for the table. All files are free to download.
 | Action Token | [Download](/files/dungeon_crawler_carl/action_token.3mf) | Track action economy at the table |
 | AI Favor Coin | [Download](/files/dungeon_crawler_carl/ai_favor_coin.3mf) | Represent AI Favor during play |
 | Evading/Tanking Token | [Download](/files/dungeon_crawler_carl/evading_tanking_token.3mf) | Dual-purpose defensive stance token |
+| Player Pack | [Download](/files/dungeon_crawler_carl/PlayerPack.3mf) | Player health and mana tracker for the table |
+| Boss Bar Pack | [Download](/files/dungeon_crawler_carl/BossBarPack.3mf) | Boss health bar tracker for the table, hangs on your GM Screen |
 
 ## 🛒 Buy the Game
 

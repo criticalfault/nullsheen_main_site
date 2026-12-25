@@ -85,12 +85,14 @@ I've decided to attempt to collect as much as I possibly can for various project
 | Tool        | URL   | Description |
 | ----------- | ----- | ----------- |
 |Chummer5|[https://github.com/chummer5a/chummer5a](https://github.com/chummer5a/chummer5a)|Another of the Chummer series of character generators. Has to be installed|
+|Chummer Web|[https://chummer-web.millionskenken.org/?lang=en](https://chummer-web.millionskenken.org/?lang=en)|Free browser-based character creation and management for SR5. No install or account required — characters are stored locally. Supports importing/exporting Chummer5a files (.chum5), sharing read-only character sheets via URL, and Foundry VTT SR5 integration. Available in English and Japanese.|
 |Omae v.2|[https://heyomae.github.io/](https://heyomae.github.io/)|Web App Character Generator|
 |Shadowrun 5th Sheet|[https://shadowrun-5th-sheet.vercel.app/](https://shadowrun-5th-sheet.vercel.app/)|Online character sheet for SR5|
 |SR5 Foundry VTT|[https://github.com/SR5-FoundryVTT/SR5-FoundryVTT](https://github.com/SR5-FoundryVTT/SR5-FoundryVTT)|Foundry VTT game system for Shadowrun 5th Edition|
 |Fatman's Cyberdeck, Init Tracker, etc|[https://monad5.fatman.dev/](https://monad5.fatman.dev/)|A collection of SR5 tools including a cyberdeck builder and initiative tracker|
 |Shadowrun Fansite|[https://www.shadowrunfans.net/](https://www.shadowrunfans.net/)|A fan site and some Matrix tools for 5e|
 |SR5 Current Version: v02_01|[SR5 Current Version: v02_01](/files/SR5_Framework02_01.cmpgn)|VTT Map Tool Macro Set - requires MapTool 1.3.b68+|
+
 
 ## Shadowrun 6th Edition
 | Tool        | URL   | Description |
