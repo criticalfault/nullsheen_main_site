@@ -86,3 +86,7 @@ They fought hard, bled, and were broken by the enemy, but refused to let themsel
 Make sure your players can see what their fights change in the world. The adventure is ultimately about freeing a neighborhood that has been more or less completely crushed under the heel of the Lord Ruler. Make sure they see that neighborhood early, and let it sink in what it looks like when a whole people's will has been broken.
 
 Then show them that they ARE making a difference. Have people come outside and open market stalls long abandoned. Have them see a skaa look up from the ground at the others gathering. If they can see that they bleed and die for a reason, they will fight all the harder for it.
+
+---
+
+If any of this has you wanting to run Mistborn yourself, the [Cosmere RPG Mistborn Starter Set](https://www.drivethrurpg.com/product/581304/cosmere-rpg-mistborn-starter-set?affiliate_id=135005) is a great place to begin. It comes with everything you need to get a table going — pre-generated characters, an introductory adventure, and a rules primer that gets new players rolling dice fast. If your group already loves the books, this is the shortest path to the table.
