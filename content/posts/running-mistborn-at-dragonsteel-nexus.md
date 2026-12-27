@@ -1,6 +1,6 @@
 ---
 title: "Running Mistborn at Dragonsteel Nexus"
-date: 2025-07-14T00:00:00Z
+date: 2026-12-27T00:00:00Z
 draft: false
 authors: ["Dean"]
 banner: "/images/HopeInAshes.png"
@@ -14,7 +14,7 @@ keywords: ["Mistborn RPG", "Dragonsteel Nexus", "Cosmere RPG convention", "runni
 
 I ended up running games for Brotherwise Games at Dragonsteel Nexus this year after being invited as a GM. I had never been to Nexus before, and I had only really become a fan of Brandon Sanderson and the Cosmere this year. Getting into Nexus itself was a lot like going to Gen Con, but with a LOT more cosplayers. I will say, though, the general vibe is very different from any other convention I have been to. RPGs were the smallest aspect of the con, so it just feels different. Everyone is wildly excited to show off their pin collections, cosplays, you name it. Everyone is just more excited to be there than at anything else I have been to.
 
-I ran *Hope in Ashes*, which is the first adventure in the Mistborn Legacy Grand Campaign, and it was a great adventure. It does a little bit of everything you will want to show off. It gives a great first impression of how the game works, how the world should feel, and how those two things work together.
+I ran *Hope in Ashes*, which is the first adventure in the *Mistborn Legacy* Grand Campaign, and it was a great adventure. It does a little bit of everything you will want to show off. It gives a great first impression of how the game works, how the world should feel, and how those two things work together.
 
 
     **SPOILER WARNING:** This post gives away key scenes. If you're going to play *Hope in Ashes* or Mistborn Legacy, stop here and send this to your GM.
