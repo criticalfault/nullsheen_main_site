@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="{{ .Site.LanguageCode }}">
+
+  <head>
+    {{ partial "headers.html" . }}
+    {{ partial "custom_headers.html" . }}
+    {{ partial "seo-jsonld.html" . }}
+  </head>
+
+  <body>
+
+    <div id="all">
+        {{ partial "top.html" . }}
+
+        {{ partial "nav.html" . }}
+
+        {{ partial "breadcrumbs.html" . }}
+
+        <div id="content">
+            <!-- The tool: set by "tool" in the page's front matter -->
+            <div class="container-fluid" style="max-width: 1400px; margin-bottom: 40px;">
+                {{ partial "dcc-tools/embed.html" (dict "page" . "tool" .Params.tool) }}
+            </div>
+
+            <div class="container">
+
+                <div class="row">
+
+                    <div class="col-md-12">
+
+                        <div id="post-content">
+                          {{ .Content }}
+                        </div>
+
+                        {{ partial "affiliate-disclosure.html" . }}
+
+                        {{ partial "newsletter.html" . }}
+
+                    </div>
+
+                </div>
+                <!-- /.row -->
+
+            </div>
+            <!-- /.container -->
+
+        </div>
+        <!-- /#content -->
+
+        {{ partial "footer.html" . }}
+
+    </div>
+    <!-- /#all -->
+
+    {{ partial "scripts.html" . }}
+
+  </body>
+</html>
