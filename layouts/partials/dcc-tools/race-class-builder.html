@@ -1,0 +1,70 @@
+{{- /* Race Builder and Class Builder share this markup. .tool is "race-builder" or "class-builder". */ -}}
+{{- $race := eq .tool "race-builder" -}}
+<div class="app">
+<header class="top"><div class="in">
+  <p>The core book's Build System (pp. 158–162): {{ if $race }}25 Build Points for a Race{{ else }}30 Build Points for a Class{{ end }}, plus up to 5 more from detriments. Leftover points are lost.</p>
+  <div class="tabs" role="tablist"><button role="tab" id="tab-build" aria-selected="true">Build a {{ if $race }}Race{{ else }}Class{{ end }}</button><button role="tab" id="tab-saved" aria-selected="false">Saved {{ if $race }}Races{{ else }}Classes{{ end }}</button>{{ with .other }}<a href="{{ . }}">{{ if $race }}Class{{ else }}Race{{ end }} Builder →</a>{{ end }}</div>
+</div></header>
+
+<div class="wrap" id="builder">
+  <div>
+    <section class="panel">
+      <h3 id="conceptTitle">Concept</h3>
+      <p class="hint" id="conceptHint"></p>
+      <div class="form">
+        <label class="f">Name<input id="bName"></label>
+        <label class="f" id="sizeWrap">Size<select id="bSize"><option>Tiny</option><option>Small</option><option>Petite</option><option selected>Medium</option><option>Large</option><option>Huge</option></select></label>
+        <label class="f">Prerequisites (optional)<input id="bPre" placeholder="e.g. a DEX Skill at Rank 5+"></label>
+      </div>
+      <div style="margin-top:10px" class="toggle" id="originBox"></div>
+      <div style="margin-top:10px" id="typesBox"></div>
+      <label class="f" style="margin-top:10px">Description<textarea id="bDesc"></textarea></label>
+    </section>
+
+    <section class="panel">
+      <h3>Stats</h3>
+      <p class="hint">+1 to a Stat costs 1 Build Point. Going below 0 is a detriment: every −2 gives back 1 point.</p>
+      <div class="stats" id="stats"></div>
+    </section>
+
+    <section class="panel">
+      <h3>Skills &amp; Spells</h3>
+      <p class="hint">+1 Rank costs 2 points (Passive ones too). A Skill you couldn't normally learn (Racial or Limited, like Cockroach or Light on Your Feet) costs 4 a Rank. <span id="passiveNote"></span></p>
+      <div id="skills"></div>
+      <div class="adder"><select id="skillPick" aria-label="Skill or Spell"></select><button class="btn" id="addSkill" type="button">Add +1</button></div>
+      <h3 style="font-size:18px;margin-top:16px">Skill groups</h3>
+      <p class="hint">+1 to every Skill in a thematically linked group: 4 points for 3–5 Skills, 6 for 6 or more. Passive Skills, Spells and Racial Skills aren't in groups.</p>
+      <div id="groups"></div>
+      <div class="adder"><select id="groupPick" aria-label="Skill group"></select><button class="btn" id="addGroup" type="button">Add +1</button></div>
+    </section>
+
+    <section class="panel">
+      <h3>Benefits</h3>
+      <p class="hint">The book's menu, paraphrased. Add one, then say what it applies to. Things with no mechanical effect (skin colour, a smell, a voice) are free.</p>
+      <div id="picked"></div>
+      <div id="benefits"></div>
+    </section>
+
+    <section class="panel">
+      <h3>Detriments</h3>
+      <p class="hint">Optional. They refund Build Points, but no more than 5 per build (Stat penalties above count too).</p>
+      <div id="dpicked"></div>
+      <div class="rowl" style="border:0"><span>Penalty to Skills you already have (1 point per −2)</span><span></span><span class="step"><button type="button" data-skp="-1" aria-label="Less">−</button><b id="skpv" class="num" style="min-width:2ch;text-align:center">0</b><button type="button" data-skp="1" aria-label="More">+</button></span></div>
+      <div id="detriments"></div>
+    </section>
+  </div>
+
+  <aside class="side">
+    <div class="meter" aria-live="polite">
+      <div class="big"><div><b id="left">25</b> <span class="small">Build Points left</span></div><div class="small" id="sum"></div></div>
+      <div class="bar" id="bar"></div>
+      <ul class="warn" id="warn"></ul>
+    </div>
+    <div class="entry" id="entry"></div>
+    <div class="acts"><button class="btn" id="save" type="button">Save build</button><button class="btn ghost" id="copy" type="button">Copy as text</button><button class="btn ghost" id="newB" type="button">Start blank</button><button class="btn ghost" id="exB" type="button">Load an example</button></div>
+    <p class="small">Builds are saved in this browser only. Run the result past your GM: the book calls the menu a guide, not a contract.</p>
+  </aside>
+</div>
+
+<div class="wrap" id="savedView" hidden><div><section class="panel"><h3>Saved builds</h3><p class="hint">Stored in this browser.</p><div class="saved" id="savedList"></div></section></div><div></div></div>
+</div>

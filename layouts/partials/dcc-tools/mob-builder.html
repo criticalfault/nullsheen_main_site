@@ -1,0 +1,161 @@
+<div class="app">
+<div class="cq">
+<header>
+  <div>
+    <div class="sub">Builds Mobs, Elites and Bosses from the core book's Ch. 5 formulas, then checks them against a reference crawler.</div>
+  </div>
+  <div class="hdr-btns">
+    <button id="btnNew">New</button>
+    <button id="btnExample">Load an example</button>
+    <button id="btnRoster">Roster</button>
+  </div>
+</header>
+
+<main>
+<!-- LEFT: inputs -->
+<section>
+  <div class="card">
+    <h2>Identity</h2>
+    <div class="row"><div><label>Name</label><input id="name"></div></div>
+    <div class="row"><div><label>Kind</label>
+      <div class="seg" id="kindSeg">
+        <button data-v="mob">Mob</button><button data-v="elite">Elite</button><button data-v="boss">Boss</button>
+      </div></div></div>
+    <div class="row" id="bossTierRow"><div><label>Boss tier (Table 50)</label>
+      <select id="bossTier">
+        <option>Neighborhood</option><option>Borough</option><option>City</option><option>Province</option><option>Country</option><option>Floor</option>
+      </select></div></div>
+    <div class="row c2">
+      <div><label>Size (Table 9)</label><select id="size"></select></div>
+      <div><label>Type / keywords</label><input id="type" placeholder="Mutated, Goblin, Undead…"></div>
+    </div>
+    <div class="row c2">
+      <div><label>Floor (F)</label><input id="floor" type="number" min="1" max="18"></div>
+      <div><label>Level</label><input id="level" type="number" min="1" max="400"></div>
+    </div>
+    <div class="hint" id="levelHint"></div>
+  </div>
+
+  <div class="card">
+    <h2>Stats <small id="ptsFormula"></small></h2>
+    <div class="row c2">
+      <div><label>Archetype (auto-spread)</label>
+        <select id="archetype">
+          <option value="brute">Brute (STR/CON)</option>
+          <option value="skirmisher">Skirmisher (DEX)</option>
+          <option value="tank">Tank (CON)</option>
+          <option value="caster">Caster (INT)</option>
+          <option value="leader">Leader / Charmer (CHA/INT)</option>
+          <option value="balanced">Balanced</option>
+        </select></div>
+      <div><label>Mode</label>
+        <div class="seg" id="modeSeg"><button data-v="auto">Auto</button><button data-v="manual">Manual</button></div></div>
+    </div>
+    <div class="statgrid" id="statGrid"></div>
+    <div class="pts" id="ptsLine"></div>
+  </div>
+
+  <div class="card">
+    <h2>Defense & movement</h2>
+    <div class="row c3">
+      <div><label>Armor</label>
+        <select id="armor"><option value="0">None (+0)</option><option value="1">Armor / hide (+1)</option><option value="2">Heavy / plates (+2)</option></select></div>
+      <div><label>Caster penalty</label>
+        <select id="caster"><option value="0">—</option><option value="1">−1</option><option value="2">−2</option></select></div>
+      <div><label>Home floor</label><input id="homeFloor" type="number" min="0" placeholder="same"></div>
+    </div>
+    <div class="hint">DR = Floor + armor − caster penalty. A Mob from a deeper floor keeps its home floor's DR (book p. 270).</div>
+    <div class="row c2" style="margin-top:10px">
+      <div><label>Move</label><input id="move" placeholder="20+S"></div>
+      <div><label>Vulnerable to</label><input id="vuln" placeholder="Fire"></div>
+    </div>
+    <div class="row c2">
+      <div><label>Resistant to (half)</label><input id="resist" placeholder="Poison, Ice"></div>
+      <div><label>Immune to</label><input id="immune" placeholder="Necrotic"></div>
+    </div>
+  </div>
+
+  <div class="card">
+    <h2>Attacks <button class="small" id="addAtk">+ Add attack</button></h2>
+    <div id="attacks"></div>
+    <div class="hint">Dice count comes from Table 51 by Level. Area attacks and attacks with slot-loss / bad-Evade riders take −1d. Debuff-on-hit attacks can use small dice (d4) — trigger them on any hit, not just a Major Fail.</div>
+  </div>
+
+  <div class="card">
+    <h2>Notes</h2>
+    <textarea id="notes" rows="4" placeholder="Tactics, triggers, weaknesses for Look for Clues…"></textarea>
+  </div>
+</section>
+
+<!-- RIGHT: output -->
+<section>
+  <div class="grid2">
+    <div>
+      <div class="card" style="padding:12px">
+        <div class="block" id="block"></div>
+        <div style="display:flex;gap:8px;margin-top:12px;flex-wrap:wrap">
+          <button class="primary" id="copyMd">Copy as Markdown</button>
+          <button id="copyTxt">Copy plain text</button>
+          <button id="saveRoster">Save to roster</button>
+        </div>
+      </div>
+      <div class="card">
+        <h2>Balance flags</h2>
+        <ul class="flags" id="flags"></ul>
+      </div>
+    </div>
+    <div>
+      <div class="card">
+        <h2>Reference crawler <small>edit to match your table</small></h2>
+        <div class="row c3">
+          <div><label>Attack bonus (Rank + Mod)</label><input id="crAtk" type="number"></div>
+          <div><label>Avg damage / hit</label><input id="crDmg" type="number" step="0.5"></div>
+          <div><label>Armor-Piercing?</label><select id="crAP"><option value="0">No</option><option value="1">Yes</option></select></div>
+        </div>
+        <div class="row c3">
+          <div><label>DEX mod (Evade)</label><input id="crDex" type="number"></div>
+          <div><label>CON mod (slot value)</label><input id="crCon" type="number"></div>
+          <div><label>DR</label><input id="crDR" type="number"></div>
+        </div>
+        <div class="row c2">
+          <div><label>Party size</label><input id="party" type="number" min="1" max="12"></div>
+          <div><label>Party avg Level</label><input id="partyLvl" type="number" min="1"></div>
+        </div>
+        <button class="small" id="crDefaults">Reset to floor defaults</button>
+        <div class="hint">Defaults are a typical light-armor crawler mid-floor, from <a href="/posts/math-of-the-crawl/">The Math of the Crawl</a>. Floors 7 and up are guesses. Change them to your actual crawlers.</div>
+      </div>
+
+      <div class="card">
+        <h2>Durability <small>crawlers hitting it</small></h2>
+        <div class="kpis" id="durKpis"></div>
+      </div>
+
+      <div class="card">
+        <h2>Threat <small>it hitting crawlers</small></h2>
+        <div class="scroll"><table id="threatTbl"></table></div>
+      </div>
+
+      <div class="card">
+        <h2>Encounter size <small>Table 49</small></h2>
+        <div id="enc" class="scroll"></div>
+      </div>
+    </div>
+  </div>
+</main>
+
+</div>
+<div class="modal" id="rosterModal">
+  <div class="card">
+    <h2>Roster <button class="small" id="closeRoster">Close</button></h2>
+    <div id="rosterList"></div>
+    <h2 style="margin-top:16px">Import / export <small>JSON, for backups or sharing</small></h2>
+    <textarea id="rosterJson" rows="6" placeholder="Paste roster JSON here to import"></textarea>
+    <div style="display:flex;gap:8px;margin-top:8px">
+      <button id="exportRoster">Copy roster JSON</button>
+      <button id="importRoster">Import pasted JSON</button>
+    </div>
+    <div class="hint">The roster lives in this browser only. Copy the JSON somewhere safe to back it up or move it to another device.</div>
+  </div>
+</div>
+<div class="toast" id="toast"></div>
+</div>

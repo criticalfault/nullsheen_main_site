@@ -31,6 +31,12 @@ All of our web-based tools are free to use. Click any tool below to learn more o
 
 - **[Mystery Web](https://mystery-web.nullsheen.com/)** - Build investigation webs for your Cosmere campaigns. Create columns of clue cards, draw links between them, and add an optional finale box. Great for plotting out mysteries across Roshar or Scadrial.
 
+### Dungeon Crawler Carl RPG
+
+- **[Mob Builder](/tools/dcc-mob-builder/)** - Build Mobs, Elites and Bosses and check how hard they hit
+- **[Race Builder](/tools/dcc-race-builder/)** - Design custom Races on the 25-point budget
+- **[Class Builder](/tools/dcc-class-builder/)** - Design custom Classes on the 30-point budget
+
 ### Rifts
 
 - **[Rifts Initiative Tracker](/tools/rifts-initiative-tracker/)** - Track Rifts combat encounters

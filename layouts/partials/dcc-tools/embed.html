@@ -1,0 +1,24 @@
+{{- /*
+  Drops one DCC tool into any template:
+    {{ partial "dcc-tools/embed.html" (dict "page" . "tool" "mob-builder") }}
+  tool: "mob-builder", "race-builder" or "class-builder".
+  In Markdown content, use the shortcode instead: {{< dcc-tool "mob-builder" >}}
+*/ -}}
+{{- $tool := .tool -}}
+{{- $src := index (dict "mob-builder" "mob-builder" "race-builder" "race-class-builder" "class-builder" "race-class-builder") $tool -}}
+{{- if not $src }}{{ errorf "dcc-tool: unknown tool %q in %s" $tool .page.File }}{{ end -}}
+{{- $css := resources.Get (printf "dcc-tools/%s.css" $src) -}}
+{{- $js := resources.Get (printf "dcc-tools/%s.js" $src) | fingerprint -}}
+{{- $fonts := cond (eq $src "mob-builder") "family=Chakra+Petch:wght@500;600;700&family=JetBrains+Mono:wght@400;600&family=Inter:wght@400;500;600" "family=Oswald:wght@500;600;700&family=Inter:wght@400;500;600;700" -}}
+{{- $otherName := index (dict "race-builder" "class-builder" "class-builder" "race-builder") $tool -}}
+{{- $other := "" -}}
+{{- with $otherName }}{{ with site.GetPage (printf "/tools/dcc-%s" .) }}{{ $other = .RelPermalink }}{{ end }}{{ end -}}
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?{{ $fonts | safeURL }}&display=swap">
+<div data-dcc-tool="{{ $tool }}">
+<template shadowrootmode="open">
+<style>{{ $css.Content | safeCSS }}</style>
+{{ partial (printf "dcc-tools/%s.html" $src) (dict "tool" $tool "other" $other) }}
+</template>
+</div>
+<noscript><p>This tool needs JavaScript turned on.</p></noscript>
+<script src="{{ $js.RelPermalink }}" integrity="{{ $js.Data.Integrity }}" defer></script>

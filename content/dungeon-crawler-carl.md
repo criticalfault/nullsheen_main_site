@@ -13,12 +13,12 @@ Based on Matt Dinniman's LitRPG series, Dungeon Crawler Carl drops players into 
 ## 🎲 Tools
 
 - **[Character Sheet (Form Fillable)](/files/dungeon_crawler_carl/CharacterSheetFillable-V2_082026.pdf)** — fillable PDF character sheet (v2)
+- **[Class Builder](/tools/dcc-class-builder/)** — build custom classes with automatic point calculation to keep them table legal
+- **[Race Builder](/tools/dcc-race-builder/)** — design races with the same point-balanced validation
+- **[Mob Builder](/tools/dcc-mob-builder/)** — stat out Mobs, Elites and Bosses and check them against a typical crawler
 
 ### Coming Soon
 
-- **Class Builder** — build custom classes with automatic point calculation to keep them table legal
-- **Race Builder** — design races with the same point-balanced validation
-- **Mob Builder** — stat out enemies and verify they meet table legal point totals
 - **Neighborhood Planner** — guidelines and tools for designing dungeon neighborhoods and floors
 
 ## 🖨️ 3D Prints
@@ -33,6 +33,7 @@ Tokens and props you can print for the table. All files are free to download.
 | Player Pack | [Download](/files/dungeon_crawler_carl/PlayerPack.3mf) | Player health and mana tracker for the table |
 | Boss Bar Pack | [Download](/files/dungeon_crawler_carl/BossBarPack.3mf) | Boss health bar tracker for the table, hangs on your GM Screen |
 | GM Screen Countdown Clock | [Download](/files/dungeon_crawler_carl/GMScreenCountdownClock.3mf) | Countdown clock that hangs on your GM Screen |
+| Player Token Set (No AMS) | [Download](/files/dungeon_crawler_carl/no_ams_player_set_all_stls.zip) | Player tokens as individual STLs for printers without an AMS |
 
 ## 🛒 Buy the Game
 
@@ -50,6 +51,7 @@ The Dungeon Crawler Carl RPG is published by **Renegade Game Studios** and relea
 - **[Official DCC RPG Site](https://dungeoncrawlercarl.renegadegamestudios.com/)** — news, store, and game info from Renegade Game Studios
 - **[Renegade Game Studios — DCC Products](https://renegadegamestudios.com/dungeon-crawler-carl/)** — full product listing
 - **[DCC News & Announcements](https://dungeoncrawlercarl.renegadegamestudios.com/dcc-news)** — official blog
+- **[Dungeon Anarchists - YouTube Channel](https://www.youtube.com/@DungeonAnarchists)** — YouTubers who helped design the system; great for new GMs learning the game
 
 ---
 
