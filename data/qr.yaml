@@ -13,3 +13,8 @@
   target: /
   campaign: qr-test
   medium: test
+
+- code: chip
+  target: /
+  campaign: nullsheen-chip
+  medium: chip
