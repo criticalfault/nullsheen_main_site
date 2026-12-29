@@ -32,8 +32,22 @@
       <p class="hint">+1 Rank costs 2 points (Passive ones too). A Skill you couldn't normally learn (Racial or Limited, like Cockroach or Light on Your Feet) costs 4 a Rank. <span id="passiveNote"></span></p>
       <div id="skills"></div>
       <div class="adder"><select id="skillPick" aria-label="Skill or Spell"></select><button class="btn" id="addSkill" type="button">Add +1</button></div>
+      <details class="tier" style="margin-top:12px"><summary>＋ Make a Custom Skill</summary>
+        <p class="hint">For a Skill or Spell your table made up. It costs the same as any other and gets marked for GM approval. The book's advice: the narrower it is, the stronger it can be, and it should never replace Evade.</p>
+        <div class="form">
+          <label class="f">Name<input id="cName" maxlength="60" placeholder="e.g. Coupon Fu"></label>
+          <label class="f">Kind<select id="cKind"><option value="u">Utility Skill</option><option value="a">Attack Skill</option><option value="s">Spell</option></select></label>
+          <label class="f" id="cStatWrap">Stat<select id="cStat"><option value="STR">Strength</option><option value="INT">Intelligence</option><option value="CON">Constitution</option><option value="DEX">Dexterity</option><option value="CHA">Charisma</option></select></label>
+        </div>
+        <label class="f" style="margin-top:10px">What it does<textarea id="cDo" maxlength="400"></textarea></label>
+        <label class="ck"><input type="checkbox" id="cPassive"> Passive (no roll){{ if not $race }}. Counts toward the limit of 5 Passive Ranks{{ end }}</label>
+        <label class="ck"><input type="checkbox" id="cLimited"> Only this {{ if $race }}Race{{ else }}Class{{ end }} can learn it (4 points a Rank instead of 2)</label>
+        <button class="btn" id="addCustom" type="button">Add Custom Skill</button>
+        <p class="small" id="cMsg" role="status"></p>
+        <div id="customKept"></div>
+      </details>
       <h3 style="font-size:18px;margin-top:16px">Skill groups</h3>
-      <p class="hint">+1 to every Skill in a thematically linked group: 4 points for 3–5 Skills, 6 for 6 or more. Passive Skills, Spells and Racial Skills aren't in groups.</p>
+      <p class="hint">+1 to every Skill in a thematically linked group: 4 points for 3–5 Skills, 6 for 6 or more. Passive Skills, Spells, Racial Skills and Custom Skills aren't in groups.</p>
       <div id="groups"></div>
       <div class="adder"><select id="groupPick" aria-label="Skill group"></select><button class="btn" id="addGroup" type="button">Add +1</button></div>
     </section>
@@ -60,6 +74,7 @@
       <div class="bar" id="bar"></div>
       <ul class="warn" id="warn"></ul>
     </div>
+    <div class="gm" id="gm" hidden><h3>Needs GM approval</h3><p class="small">These aren't in the book. Your GM decides whether they're allowed, how they work and what they cost.</p><ul id="gmList"></ul></div>
     <div class="entry" id="entry"></div>
     <div class="acts"><button class="btn" id="save" type="button">Save build</button><button class="btn ghost" id="copy" type="button">Copy as text</button><button class="btn ghost" id="newB" type="button">Start blank</button><button class="btn ghost" id="exB" type="button">Load an example</button></div>
     <p class="small">Builds are saved in this browser only. Run the result past your GM: the book calls the menu a guide, not a contract.</p>

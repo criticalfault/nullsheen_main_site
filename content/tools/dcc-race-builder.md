@@ -19,6 +19,7 @@ tags: ['Dungeon Crawler Carl', 'GM Helper', 'TTRPG']
 
 ## Good to Know
 
+- **Made up your own Skill?** Open "Make a Custom Skill" under Skills & Spells. It joins your Skill list for later builds and gets listed under "Needs GM approval".
 - **Your builds stay in your browser.** Use Copy as text to paste one into your notes.
 - **"On budget" isn't "approved."** The book treats its menu as a guide, so show the build to your GM.
 
